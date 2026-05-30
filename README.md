@@ -1,14 +1,16 @@
 <!-- ====== HEADER ====== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:4169E1&height=200&section=header&text=Yeshwanth%20Balaji&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Backend%20%26%20Cloud&descSize=18&descAlignY=58" width="100%"/>
+# Hi, I'm Yeshwanth Balaji 👋
+
+### Software Engineer &nbsp;•&nbsp; AI Systems &nbsp;•&nbsp; Backend & Cloud
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8A2BE2&center=true&vCenter=true&width=600&lines=Building+production-grade+AI+systems;Scalable+backends+%26+cloud-native+architecture;RAG+pipelines+%26+LLM+optimization;Turning+intelligence+into+real-world+products)](https://git.io/typing-svg)
 
 <img src="https://komarev.com/ghpvc/?username=YeshwanthBalaji0412&label=Profile%20Views&color=8A2BE2&style=for-the-badge" alt="Profile views" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yeshwanthbalaji)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balaji.y@northeastern.edu)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yeshwanthbalaji.dev@gmail.com)
 
 </div>
 
@@ -110,11 +112,9 @@ currently: Building SAGE, an AI compliance reasoning engine (GPT-4o + LangChain 
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=YeshwanthBalaji0412&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeshwanthBalaji0412&theme=radical&hide_border=true&layout=compact&langs_count=8" />
 
-<img src="https://nirzak-streak-stats.vercel.app/?user=YeshwanthBalaji0412&theme=radical&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=YeshwanthBalaji0412&theme=radical&hide_border=true" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=YeshwanthBalaji0412&theme=react-dark&hide_border=true&area=true&color=8A2BE2&line=8A2BE2&point=ffffff" width="95%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=YeshwanthBalaji0412&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1" width="95%" />
 
 </div>
 
@@ -127,7 +127,7 @@ currently: Building SAGE, an AI compliance reasoning engine (GPT-4o + LangChain 
 I'm always up for conversations about AI systems, scalable backends, or building something that actually ships.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yeshwanthbalaji)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:balaji.y@northeastern.edu)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yeshwanthbalaji.dev@gmail.com)
 
 <i>Building intelligent systems that solve real problems — cleanly, at scale.</i>
 
