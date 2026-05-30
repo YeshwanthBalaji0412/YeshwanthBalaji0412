@@ -109,9 +109,6 @@ currently: Building SAGE, an AI compliance reasoning engine (GPT-4o + LangChain 
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YeshwanthBalaji0412&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YeshwanthBalaji0412&theme=radical&hide_border=true&layout=compact&langs_count=8" />
-
 <img src="https://streak-stats.demolab.com/?user=YeshwanthBalaji0412&theme=radical&hide_border=true" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=YeshwanthBalaji0412&theme=react-dark&hide_border=true&area=true&color=8A2BE2&line=8A2BE2&point=ffffff" width="95%" />
